@@ -1,0 +1,14 @@
+{
+    "security": {
+        "min_password_length": 8,
+        "require_api_key": true,
+        "require_special_chars": true,
+        "require_capitals": true
+    },
+    "server": {
+        "port": 8000
+    },
+    "database": {
+        "db_name": "vault.db"
+    }
+}
